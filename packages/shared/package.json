@@ -1,0 +1,12 @@
+{
+  "name": "@rc-car/shared",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./state.ts",
+  "types": "./state.ts",
+  "exports": {
+    "./state": "./state.ts",
+    "./env": "./env.ts"
+  }
+}

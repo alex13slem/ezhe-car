@@ -1,0 +1,19 @@
+{
+  "name": "rpi",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --bun run --watch src/index.ts",
+    "start": "bun --bun run src/index.ts",
+    "lint": "bun --bun check"
+  },
+  "dependencies": {
+    "@rc-car/shared": "workspace:*",
+    "jazz-tools": "^0.19.7"
+  },
+  "devDependencies": {
+    "bun-types": "^1.1.36",
+    "typescript": "^5.6.3"
+  }
+}

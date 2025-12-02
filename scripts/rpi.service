@@ -1,0 +1,18 @@
+[Unit]
+Description=RC Car RPi Jazz worker
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=@WORKDIR@
+Environment=JAZZ_SYNC_SERVER=ws://localhost:4200
+Environment=JAZZ_ACCOUNT_ID=
+Environment=JAZZ_ACCOUNT_SECRET=
+ExecStart=/usr/bin/env bash -lc "cd '@WORKDIR@' && pnpm --filter rpi start"
+Restart=on-failure
+User=pi
+Group=pi
+
+[Install]
+WantedBy=multi-user.target
